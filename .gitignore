@@ -1,0 +1,14 @@
+# 忽略 Vivado 产生的临时和编译文件夹
+*.cache/
+*.hw/
+*.ioplanning/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.Xil/
+
+# 忽略编译日志和临时生成文件
+vivado*.log
+vivado*.jou
+vivado*.str
+.Xil/
